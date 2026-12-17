@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>პანელი | MiniShop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+
+<body class="locked">
+  <header class="header">
+    <a class="logo" href="index.html">🛍️ MiniShop</a>
+    <nav>
+      <a href="index.html">მაღაზია</a>
+      <button class="btn" id="logout-btn">გასვლა</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="panel profile" id="profile"></section>
+
+    <section class="panel">
+      <h2 id="form-title">ახალი პროდუქტი</h2>
+      <form id="product-form" novalidate>
+        <input id="p-title" type="text" placeholder="სახელი">
+        <input id="p-price" type="number" step="0.01" placeholder="ფასი">
+        <input id="p-category" type="text" placeholder="კატეგორია">
+        <button class="btn" id="submit-btn" type="submit">დამატება</button>
+        <button class="btn btn-ghost hidden" id="cancel-btn" type="button">გაუქმება</button>
+      </form>
+      <p id="form-msg" class="error hidden"></p>
+    </section>
+
+    <section class="panel">
+      <h2>ჩემი პროდუქტები</h2>
+      <table>
+        <thead><tr><th>სახელი</th><th>ფასი</th><th>კატეგორია</th><th></th></tr></thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
