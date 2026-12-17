@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniShop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">🛍️ MiniShop</a>
+    <nav>
+      <a href="index.html">მაღაზია</a>
+      <a href="dashboard.html">პანელი</a>
+      <a href="login.html" id="auth-link">შესვლა</a>
+      <button class="btn" id="cart-btn">🛒 <span id="cart-count">0</span></button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="ძებნა...">
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+    <p id="error" class="error hidden"></p>
+    <div id="products" class="grid"></div>
+  </main>
+
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" data-action="close-modal">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
